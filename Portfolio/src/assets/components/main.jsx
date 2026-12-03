@@ -1,0 +1,1 @@
+import App from ",/assets/components/App.jsx";
